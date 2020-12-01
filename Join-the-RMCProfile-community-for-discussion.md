@@ -22,4 +22,4 @@ Thanks to the power of GitHub issues,
 
 ## Here follows is presented a demo for working with GitHub issues
 
-<video src="GitHub_Issues_Demo.mp4" width="320" controls preload></video>
+<video src="images/GitHub_Issues_Demo.mp4" width="320" controls preload></video>
