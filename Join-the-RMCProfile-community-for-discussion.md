@@ -19,3 +19,7 @@ Thanks to the power of GitHub issues,
 - You can browse all issues presented in a board view by hopping to the `Projects` tab above.
 
     > Again, feel free to let us know if you want to add in more boards.
+
+## Here follows is presented a demo for working with GitHub issues
+
+[[]]
