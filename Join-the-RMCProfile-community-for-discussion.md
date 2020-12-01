@@ -10,10 +10,6 @@ Thanks to the power of GitHub issues,
 
 - Markdown is supported, so your issues/comments will never be old-school any more.
 
-- You can label the issue created by yourself.
-
-    > You can use all pre-existing labels. Or, if you want to add new labels, please feel free to let us know.
-
 - You can choose the way to `watch` the updates of both RMCProfile releases and discussion topics.
 
     > By `watching`, we mean receiving email notifications. To configure this, go to the `Watch` (or `Unwatch`) dropdown menu in the top right corner of the page and select what you want to `watch`.
@@ -23,3 +19,7 @@ Thanks to the power of GitHub issues,
 - You can browse all issues presented in a board view by hopping to the `Projects` tab above.
 
     > Again, feel free to let us know if you want to add in more boards.
+
+## Here follows is presented a demo for working with GitHub issues
+
+[[]]
